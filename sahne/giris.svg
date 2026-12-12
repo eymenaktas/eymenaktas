@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Eymen Aktaş, aka Nemy. Minecraft developer, machine learning and deep learning. The person behind Akts Studio, Istanbul.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Eymen Aktaş, aka Nemy. Founder of PaketSoft, developer at BlankReel. Web, Android and machine learning. Istanbul.">
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-  .aka{font-size:20px;font-weight:600;letter-spacing:-.2px;fill:rgba(245,245,247,.66)}
+  .aka{font-size:20px;font-weight:600;letter-spacing:-.2px;fill:#ff5b4a}
   .ad{font-size:136px;font-weight:700;letter-spacing:-5.5px}
   .a1{fill:#f5f5f7}.a2{fill:rgba(245,245,247,.42)}
   .g{font-size:19px;letter-spacing:-.2px;fill:rgba(245,245,247,.66)}
@@ -17,9 +17,9 @@
 <rect x=".5" y=".5" width="1199" height="439" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
 <text class="aka u d1" x="66" y="98">aka Nemy</text>
 <text class="ad u d2" x="58" y="232"><tspan class="a1">Eymen</tspan> <tspan class="a2">Aktaş</tspan></text>
-<text class="g u d3" x="66" y="290">Minecraft developer. Machine learning and deep learning.</text>
-<text class="g u d3" x="66" y="318">The person behind Akts Studio.</text>
+<text class="g u d3" x="66" y="290">Founder of PaketSoft. Developer at BlankReel.</text>
+<text class="g u d3" x="66" y="318">Web, Android and machine learning. The person behind Akts Studio.</text>
 <rect class="c" x="64" y="364" width="1072" height="1" fill="rgba(255,255,255,.09)"/>
-<text class="m u d4" x="66" y="400">ISTANBUL</text>
+<circle class="u d4" cx="70" cy="395.5" r="4" fill="#ff5b4a"/><text class="m u d4" x="84" y="400">ISTANBUL</text>
 <text class="m u d4" x="1136" y="400" text-anchor="end">AKTS.TR · EYMEN.AKTS.TR</text>
 </svg>

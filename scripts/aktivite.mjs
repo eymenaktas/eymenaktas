@@ -41,14 +41,14 @@ if (!TOKEN) {
 
 /** Renkler — README'deki paletle ve istatistik.mjs ile aynı. */
 const R = {
-  zemin: "#0d1117",
-  kenar: "#1f2733",
+  zemin: "#0b0b0c",
+  kenar: "#232326",
   baslik: "#ff5b4a",
-  metin: "#c9d1d9",
-  soluk: "#8b949e",
+  metin: "#e8e8ed",
+  soluk: "#8e8e93",
   cizgi: "#ff5b4a",
   nokta: "#ff8a7a",
-  izgara: "#161d27",
+  izgara: "#161618",
 };
 
 async function graphql(sorgu, degiskenler) {

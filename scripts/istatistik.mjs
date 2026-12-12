@@ -36,11 +36,11 @@ if (!TOKEN) {
 
 /** Renkler — README'deki paletle aynı. */
 const R = {
-  zemin: "#0d1117",
-  kenar: "#1f2733",
+  zemin: "#0b0b0c",
+  kenar: "#232326",
   baslik: "#ff5b4a",
-  metin: "#c9d1d9",
-  soluk: "#8b949e",
+  metin: "#e8e8ed",
+  soluk: "#8e8e93",
   vurgu: "#ff8a7a",
 };
 

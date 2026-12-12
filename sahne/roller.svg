@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Now: PaketSoft, founder and developer. Ecstacy Anticheat, media manager. BlankReel, developer.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Now: PaketSoft, founder. BlankReel, developer. Akts Studio, founder.">
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
   .p{animation:u 1s cubic-bezier(.22,1,.36,1) both}
@@ -14,36 +14,38 @@
   @media (prefers-reduced-motion:reduce){.p,.nab{animation:none}}
 </style>
 <g class="p">
-  <rect width="380" height="300" rx="24" fill="#c2410c"/>
-  <g fill="#fff4ec">
-    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.16)"/>
-    <circle class="nab" cx="40" cy="38" r="4" fill="#fff4ec"/><text class="chip" x="51" y="43">Now</text>
+  <rect width="380" height="300" rx="24" fill="#ff5b4a"/>
+  <g fill="#0b0b0c">
+    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(11,11,12,.12)"/>
+    <circle class="nab" cx="40" cy="38" r="4" fill="#0b0b0c"/><text class="chip" x="51" y="43">Now</text>
     <text class="no" x="356" y="43" text-anchor="end">01</text>
     <text class="ad" x="24" y="204">PaketSoft</text>
     <text class="r" x="26" y="236">Founder &amp; developer</text>
-    <text class="s" x="26" y="262">E-commerce platform · Next.js · Prisma</text>
+    <text class="s" x="26" y="262">E-commerce platform · Next.js · PostgreSQL</text>
   </g>
 </g>
 <g class="p p2" transform="translate(410 0)">
-  <rect width="380" height="300" rx="24" fill="#2b1d5c"/>
-  <g fill="#efeaff">
-    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.14)"/>
-    <circle class="nab" cx="40" cy="38" r="4" fill="#efeaff"/><text class="chip" x="51" y="43">Now</text>
+  <rect width="380" height="300" rx="24" fill="#141416"/>
+  <rect x=".5" y=".5" width="379" height="299" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
+  <g fill="#f5f5f7">
+    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.08)"/>
+    <circle class="nab" cx="40" cy="38" r="4" fill="#ff5b4a"/><text class="chip" x="51" y="43">Now</text>
     <text class="no" x="356" y="43" text-anchor="end">02</text>
-    <text class="ad" x="24" y="204">Ecstacy</text>
-    <text class="r" x="26" y="236">Media manager, Ecstacy Anticheat</text>
-    <text class="s" x="26" y="262">Launch content · detection videos · community</text>
-  </g>
-</g>
-<g class="p p3" transform="translate(820 0)">
-  <rect width="380" height="300" rx="24" fill="#e4e4e7"/>
-  <g fill="#0a0a0a">
-    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(0,0,0,.08)"/>
-    <circle class="nab" cx="40" cy="38" r="4" fill="#0a0a0a"/><text class="chip" x="51" y="43">Now</text>
-    <text class="no" x="356" y="43" text-anchor="end">03</text>
     <text class="ad" x="24" y="204">BlankReel</text>
     <text class="r" x="26" y="236">Developer</text>
     <text class="s" x="26" y="262">Short-form video API · Remotion · Supabase</text>
+  </g>
+</g>
+<g class="p p3" transform="translate(820 0)">
+  <rect width="380" height="300" rx="24" fill="#141416"/>
+  <rect x=".5" y=".5" width="379" height="299" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
+  <g fill="#f5f5f7">
+    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.08)"/>
+    <circle class="nab" cx="40" cy="38" r="4" fill="#ff5b4a"/><text class="chip" x="51" y="43">Now</text>
+    <text class="no" x="356" y="43" text-anchor="end">03</text>
+    <text class="ad" x="24" y="204">Akts Studio</text>
+    <text class="r" x="26" y="236">Founder</text>
+    <text class="s" x="26" y="262">Web, Android and ML · self-hosted</text>
   </g>
 </g>
 </svg>

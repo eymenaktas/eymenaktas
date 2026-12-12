@@ -17,7 +17,7 @@
 <text class="q u" x="60" y="118"><tspan class="q1">Building something?</tspan></text>
 <text class="q u d2" x="60" y="196"><tspan class="q2">Write to me</tspan></text>
 <g class="u d3">
-  <rect x="884" y="148" width="256" height="56" rx="28" fill="#f5f5f7"/>
+  <rect x="884" y="148" width="256" height="56" rx="28" fill="#ff5b4a"/>
   <text class="b" x="912" y="182">eymen@akts.tr</text>
   <g class="ok"><path d="M1102 186l12-12M1104 174h10v10" fill="none" stroke="#0b0b0c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
 </g>
