@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Now: PaketSoft, founder and developer. Ecstacy Anticheat, media manager. BlankReel, developer.">
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .p{animation:u 1s cubic-bezier(.22,1,.36,1) both}
+  .p2{animation-delay:.14s}.p3{animation-delay:.28s}
+  .ad{font-weight:900;font-size:54px;letter-spacing:-3px}
+  .r{font-size:17px;font-weight:600}
+  .s{font-size:15px;opacity:.78}
+  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:1.2px;opacity:.75}
+  .no{font-weight:900;font-size:120px;letter-spacing:-8px;opacity:.1}
+  .dot{animation:b 1.8s ease-in-out infinite}
+  @keyframes u{from{transform:translateY(46px);opacity:0}}
+  @keyframes b{50%{opacity:.25}}
+  @media (prefers-reduced-motion:reduce){.p,.dot{animation:none}}
+</style>
+<g class="p">
+  <rect width="380" height="300" rx="22" fill="#c2410c"/>
+  <g fill="#fff4ec">
+    <text class="no" x="372" y="118" text-anchor="end">01</text>
+    <text class="m" x="28" y="42">NOW</text><circle class="dot" cx="352" cy="38" r="5"/>
+    <text class="ad" x="26" y="206">PaketSoft</text>
+    <text class="r" x="28" y="240">Founder &amp; developer</text>
+    <text class="s" x="28" y="266">E-commerce platform · Next.js · Prisma</text>
+  </g>
+</g>
+<g class="p p2" transform="translate(410 0)">
+  <rect width="380" height="300" rx="22" fill="#2b1d5c"/>
+  <g fill="#efeaff">
+    <text class="no" x="372" y="118" text-anchor="end">02</text>
+    <text class="m" x="28" y="42">NOW</text><circle class="dot" cx="352" cy="38" r="5"/>
+    <text class="ad" x="26" y="206">Ecstacy</text>
+    <text class="r" x="28" y="240">Media manager, Ecstacy Anticheat</text>
+    <text class="s" x="28" y="266">Launch content · detection videos · community</text>
+  </g>
+</g>
+<g class="p p3" transform="translate(820 0)">
+  <rect width="380" height="300" rx="22" fill="#e4e4e7"/>
+  <g fill="#0a0a0a">
+    <text class="no" x="372" y="118" text-anchor="end">03</text>
+    <text class="m" x="28" y="42">NOW</text><circle class="dot" cx="352" cy="38" r="5"/>
+    <text class="ad" x="26" y="206">BlankReel</text>
+    <text class="r" x="28" y="240">Developer</text>
+    <text class="s" x="28" y="266">Short-form video API · Remotion · Supabase</text>
+  </g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Building something? Write to eymen@akts.tr">
+<style>
+  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;fill:#140302}
+  .q{font-weight:900;font-size:96px;letter-spacing:-6px}
+  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:20px;letter-spacing:.5px}
+  .t{font-size:14px;opacity:.72}
+  .ok{transform-box:fill-box;transform-origin:center;animation:o 2.4s cubic-bezier(.34,1.32,.44,1) infinite}
+  @keyframes o{0%,60%,100%{transform:none}30%{transform:translate(8px,-8px)}}
+  @media (prefers-reduced-motion:reduce){.ok{animation:none}}
+</style>
+<rect width="1200" height="260" rx="22" fill="#ff5b4a"/>
+<text class="q" x="56" y="138">Building something?</text>
+<text class="m" x="60" y="200">eymen@akts.tr</text>
+<text class="ok" x="1130" y="138" font-size="72" font-weight="900" text-anchor="end">↗</text>
+<text class="t" x="1140" y="226" text-anchor="end">Made in Istanbul · akts.tr</text>
+</svg>
