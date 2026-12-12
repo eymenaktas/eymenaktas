@@ -2,45 +2,48 @@
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
   .p{animation:u 1s cubic-bezier(.22,1,.36,1) both}
-  .p2{animation-delay:.14s}.p3{animation-delay:.28s}
-  .ad{font-weight:900;font-size:54px;letter-spacing:-3px}
-  .r{font-size:17px;font-weight:600}
-  .s{font-size:15px;opacity:.78}
-  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;letter-spacing:1.2px;opacity:.75}
-  .no{font-weight:900;font-size:120px;letter-spacing:-8px;opacity:.1}
-  .dot{animation:b 1.8s ease-in-out infinite}
-  @keyframes u{from{transform:translateY(46px);opacity:0}}
-  @keyframes b{50%{opacity:.25}}
-  @media (prefers-reduced-motion:reduce){.p,.dot{animation:none}}
+  .p2{animation-delay:.12s}.p3{animation-delay:.24s}
+  .ad{font-weight:700;font-size:50px;letter-spacing:-2px}
+  .r{font-size:17px;font-weight:600;letter-spacing:-.2px}
+  .s{font-size:14px;opacity:.72}
+  .no{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;letter-spacing:1.2px;opacity:.6}
+  .chip{font-size:13px;font-weight:600}
+  .nab{animation:n 2.4s ease-in-out infinite}
+  @keyframes u{from{transform:translateY(34px);opacity:0}}
+  @keyframes n{50%{opacity:.35}}
+  @media (prefers-reduced-motion:reduce){.p,.nab{animation:none}}
 </style>
 <g class="p">
-  <rect width="380" height="300" rx="22" fill="#c2410c"/>
+  <rect width="380" height="300" rx="24" fill="#c2410c"/>
   <g fill="#fff4ec">
-    <text class="no" x="372" y="118" text-anchor="end">01</text>
-    <text class="m" x="28" y="42">NOW</text><circle class="dot" cx="352" cy="38" r="5"/>
-    <text class="ad" x="26" y="206">PaketSoft</text>
-    <text class="r" x="28" y="240">Founder &amp; developer</text>
-    <text class="s" x="28" y="266">E-commerce platform · Next.js · Prisma</text>
+    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.16)"/>
+    <circle class="nab" cx="40" cy="38" r="4" fill="#fff4ec"/><text class="chip" x="51" y="43">Now</text>
+    <text class="no" x="356" y="43" text-anchor="end">01</text>
+    <text class="ad" x="24" y="204">PaketSoft</text>
+    <text class="r" x="26" y="236">Founder &amp; developer</text>
+    <text class="s" x="26" y="262">E-commerce platform · Next.js · Prisma</text>
   </g>
 </g>
 <g class="p p2" transform="translate(410 0)">
-  <rect width="380" height="300" rx="22" fill="#2b1d5c"/>
+  <rect width="380" height="300" rx="24" fill="#2b1d5c"/>
   <g fill="#efeaff">
-    <text class="no" x="372" y="118" text-anchor="end">02</text>
-    <text class="m" x="28" y="42">NOW</text><circle class="dot" cx="352" cy="38" r="5"/>
-    <text class="ad" x="26" y="206">Ecstacy</text>
-    <text class="r" x="28" y="240">Media manager, Ecstacy Anticheat</text>
-    <text class="s" x="28" y="266">Launch content · detection videos · community</text>
+    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.14)"/>
+    <circle class="nab" cx="40" cy="38" r="4" fill="#efeaff"/><text class="chip" x="51" y="43">Now</text>
+    <text class="no" x="356" y="43" text-anchor="end">02</text>
+    <text class="ad" x="24" y="204">Ecstacy</text>
+    <text class="r" x="26" y="236">Media manager, Ecstacy Anticheat</text>
+    <text class="s" x="26" y="262">Launch content · detection videos · community</text>
   </g>
 </g>
 <g class="p p3" transform="translate(820 0)">
-  <rect width="380" height="300" rx="22" fill="#e4e4e7"/>
+  <rect width="380" height="300" rx="24" fill="#e4e4e7"/>
   <g fill="#0a0a0a">
-    <text class="no" x="372" y="118" text-anchor="end">03</text>
-    <text class="m" x="28" y="42">NOW</text><circle class="dot" cx="352" cy="38" r="5"/>
-    <text class="ad" x="26" y="206">BlankReel</text>
-    <text class="r" x="28" y="240">Developer</text>
-    <text class="s" x="28" y="266">Short-form video API · Remotion · Supabase</text>
+    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(0,0,0,.08)"/>
+    <circle class="nab" cx="40" cy="38" r="4" fill="#0a0a0a"/><text class="chip" x="51" y="43">Now</text>
+    <text class="no" x="356" y="43" text-anchor="end">03</text>
+    <text class="ad" x="24" y="204">BlankReel</text>
+    <text class="r" x="26" y="236">Developer</text>
+    <text class="s" x="26" y="262">Short-form video API · Remotion · Supabase</text>
   </g>
 </g>
 </svg>

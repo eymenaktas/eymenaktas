@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Eymen Aktaş, aka Nemy. Developer from Istanbul.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Eymen Aktaş, aka Nemy. Minecraft developer, machine learning and deep learning. The person behind Akts Studio, Istanbul.">
 <style>
   text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-  .ad{font-weight:900;font-size:270px;letter-spacing:-20px;fill:#f2f0ea}
-  .w{animation:r 1.15s cubic-bezier(.22,1,.36,1) both .15s}
-  .n{transform-box:fill-box;transform-origin:center;animation:d .9s cubic-bezier(.34,1.32,.44,1) both 1s}
-  .h{transform-box:fill-box;transform-origin:center;animation:h 2.6s cubic-bezier(.22,1,.36,1) infinite 2.2s;opacity:0}
-  .k{font-size:17px;fill:rgba(242,240,234,.62);animation:f .9s ease both 1.3s}
-  .k b{font-weight:700;fill:#f2f0ea}
-  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:14px;letter-spacing:1px;fill:rgba(242,240,234,.62);animation:f .9s ease both 1.4s}
-  @keyframes r{from{transform:translateY(380px)}}
-  @keyframes d{from{transform:scale(0)}}
-  @keyframes h{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(3.2)}}
-  @keyframes f{from{opacity:0}}
-  @media (prefers-reduced-motion:reduce){.w,.n,.k,.m{animation:none}.h{display:none}}
+  .aka{font-size:20px;font-weight:600;letter-spacing:-.2px;fill:rgba(245,245,247,.66)}
+  .ad{font-size:136px;font-weight:700;letter-spacing:-5.5px}
+  .a1{fill:#f5f5f7}.a2{fill:rgba(245,245,247,.42)}
+  .g{font-size:19px;letter-spacing:-.2px;fill:rgba(245,245,247,.66)}
+  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;letter-spacing:1.4px;fill:rgba(245,245,247,.5)}
+  .u{animation:u 1s cubic-bezier(.22,1,.36,1) both}
+  .d1{animation-delay:.05s}.d2{animation-delay:.16s}.d3{animation-delay:.3s}.d4{animation-delay:.48s}
+  .c{animation:c 1.2s cubic-bezier(.22,1,.36,1) both .5s;transform-origin:64px 0}
+  @keyframes u{from{opacity:0;transform:translateY(28px)}}
+  @keyframes c{from{transform:scaleX(0)}}
+  @media (prefers-reduced-motion:reduce){.u,.c{animation:none}}
 </style>
-<rect width="1200" height="460" rx="22" fill="#070707"/>
-<clipPath id="c"><rect x="0" y="0" width="1200" height="380"/></clipPath>
-<g clip-path="url(#c)"><text class="ad w" x="62" y="306" textLength="760" lengthAdjust="spacingAndGlyphs">Eymen</text></g>
-<circle class="h" cx="852" cy="284" r="23" fill="none" stroke="#ff5b4a" stroke-width="3"/>
-<circle class="n" cx="852" cy="284" r="23" fill="#ff5b4a"/>
-<text class="k" x="68" y="420"><tspan font-weight="700" fill="#f2f0ea">Eymen Aktaş, aka Nemy.</tspan> Minecraft developer, machine learning and deep learning.</text>
-<text class="m" x="1136" y="420" text-anchor="end">ISTANBUL · AKTS STUDIO</text>
+<rect width="1200" height="440" rx="24" fill="#0b0b0c"/>
+<rect x=".5" y=".5" width="1199" height="439" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
+<text class="aka u d1" x="66" y="98">aka Nemy</text>
+<text class="ad u d2" x="58" y="232"><tspan class="a1">Eymen</tspan> <tspan class="a2">Aktaş</tspan></text>
+<text class="g u d3" x="66" y="290">Minecraft developer. Machine learning and deep learning.</text>
+<text class="g u d3" x="66" y="318">The person behind Akts Studio.</text>
+<rect class="c" x="64" y="364" width="1072" height="1" fill="rgba(255,255,255,.09)"/>
+<text class="m u d4" x="66" y="400">ISTANBUL</text>
+<text class="m u d4" x="1136" y="400" text-anchor="end">AKTS.TR · EYMEN.AKTS.TR</text>
 </svg>

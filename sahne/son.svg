@@ -1,16 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Building something? Write to eymen@akts.tr">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Building something? Write to eymen@akts.tr">
 <style>
-  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;fill:#140302}
-  .q{font-weight:900;font-size:96px;letter-spacing:-6px}
-  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:20px;letter-spacing:.5px}
-  .t{font-size:14px;opacity:.72}
-  .ok{transform-box:fill-box;transform-origin:center;animation:o 2.4s cubic-bezier(.34,1.32,.44,1) infinite}
-  @keyframes o{0%,60%,100%{transform:none}30%{transform:translate(8px,-8px)}}
-  @media (prefers-reduced-motion:reduce){.ok{animation:none}}
+  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+  .q{font-weight:700;font-size:76px;letter-spacing:-3px}
+  .q1{fill:#f5f5f7}.q2{fill:rgba(245,245,247,.42)}
+  .b{font-size:18px;font-weight:600;letter-spacing:-.2px;fill:#0b0b0c}
+  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;letter-spacing:1.4px;fill:rgba(245,245,247,.5)}
+  .u{animation:u 1s cubic-bezier(.22,1,.36,1) both}
+  .d2{animation-delay:.14s}.d3{animation-delay:.28s}
+  .ok{transform-box:fill-box;transform-origin:center;animation:o 2.8s cubic-bezier(.22,1,.36,1) infinite 1.2s}
+  @keyframes u{from{opacity:0;transform:translateY(24px)}}
+  @keyframes o{0%,55%,100%{transform:none}25%{transform:translate(3px,-3px)}}
+  @media (prefers-reduced-motion:reduce){.u,.ok{animation:none}}
 </style>
-<rect width="1200" height="260" rx="22" fill="#ff5b4a"/>
-<text class="q" x="56" y="138">Building something?</text>
-<text class="m" x="60" y="200">eymen@akts.tr</text>
-<text class="ok" x="1130" y="138" font-size="72" font-weight="900" text-anchor="end">↗</text>
-<text class="t" x="1140" y="226" text-anchor="end">Made in Istanbul · akts.tr</text>
+<rect width="1200" height="280" rx="24" fill="#0b0b0c"/>
+<rect x=".5" y=".5" width="1199" height="279" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
+<text class="q u" x="60" y="118"><tspan class="q1">Building something?</tspan></text>
+<text class="q u d2" x="60" y="196"><tspan class="q2">Write to me.</tspan></text>
+<g class="u d3">
+  <rect x="884" y="148" width="256" height="56" rx="28" fill="#f5f5f7"/>
+  <text class="b" x="912" y="182">eymen@akts.tr</text>
+  <g class="ok"><path d="M1102 186l12-12M1104 174h10v10" fill="none" stroke="#0b0b0c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<text class="m" x="1140" y="246" text-anchor="end">MADE IN ISTANBUL · AKTS.TR</text>
 </svg>
