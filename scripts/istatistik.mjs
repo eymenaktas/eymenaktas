@@ -186,7 +186,7 @@ const dilListesi = diller
     return `<g class="g" style="animation-delay:${i * 70}ms">
       <circle cx="${px + 5}" cy="${py - 4}" r="5" fill="${d.renk}" />
       <text x="${px + 18}" y="${py}" class="e">${kacir(d.ad)}</text>
-      <text x="${px + 108}" y="${py}" class="k" text-anchor="end">${d.oran.toFixed(1)}%</text>
+      <text x="${px + 126}" y="${py}" class="k" text-anchor="end">${d.oran.toFixed(1)}%</text>
     </g>`;
   })
   .join("\n");
