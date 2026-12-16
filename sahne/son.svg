@@ -1,24 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="Building something? Write to eymen@akts.tr">
-<defs>
-  <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0%" stop-color="#0e0f18"/>
-    <stop offset="100%" stop-color="#09090d"/>
-  </linearGradient>
-  <linearGradient id="fglow" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="#6366f1" stop-opacity=".22"/>
-    <stop offset="50%" stop-color="#38bdf8" stop-opacity=".14"/>
-    <stop offset="100%" stop-color="#ff5b4a" stop-opacity=".18"/>
-  </linearGradient>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="148" viewBox="0 0 1200 148" role="img" aria-label="Building something? Write to eymen@akts.tr">
 <style>
-  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif}
+  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
   .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 </style>
-<rect width="1200" height="160" rx="24" fill="url(#fbg)"/>
-<rect width="1200" height="160" rx="24" fill="url(#fglow)"/>
-<rect x=".5" y=".5" width="1199" height="159" rx="23.5" fill="none" stroke="rgba(255,255,255,.12)"/>
-<text x="56" y="74" font-size="32" font-weight="700" letter-spacing="-1.2" fill="#f5f5f7">Building something ambitious?</text>
-<text x="56" y="108" font-size="16" fill="rgba(245,245,247,.68)">Design systems, self-hosted platforms, WebXR or applied ML — let’s talk.</text>
-<rect x="920" y="54" width="224" height="52" rx="26" fill="#f5f5f7"/>
-<text class="m" x="1032" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#09090d">eymen@akts.tr →</text>
+<rect width="1200" height="148" rx="24" fill="#0b0b0c"/>
+<rect x=".5" y=".5" width="1199" height="147" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
+<text x="58" y="68" font-size="30" font-weight="700" letter-spacing="-1.1px" fill="#f5f5f7">Building something?</text>
+<text x="58" y="102" font-size="16" fill="rgba(245,245,247,.62)">Write to eymen@akts.tr — Istanbul.</text>
+<rect x="938" y="50" width="204" height="48" rx="24" fill="#ff5b4a"/>
+<text class="m" x="1040" y="79" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0c">eymen@akts.tr →</text>
 </svg>
