@@ -1,51 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Now: PaketSoft, founder. BlankReel, developer. Akts Studio, founder.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-label="Flagship worlds: Akts Studio UI, PaketSoft, Yörünge, BlankReel.">
+<defs>
+  <linearGradient id="uiBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#17192d"/>
+    <stop offset="100%" stop-color="#0d0e17"/>
+  </linearGradient>
+  <linearGradient id="psBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ff6b57"/>
+    <stop offset="100%" stop-color="#e54836"/>
+  </linearGradient>
+  <linearGradient id="yrBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0c1d36"/>
+    <stop offset="100%" stop-color="#08101f"/>
+  </linearGradient>
+  <linearGradient id="brBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#18181b"/>
+    <stop offset="100%" stop-color="#0d0d10"/>
+  </linearGradient>
+</defs>
 <style>
-  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
-  .p{animation:u 1s cubic-bezier(.22,1,.36,1) both}
-  .p2{animation-delay:.12s}.p3{animation-delay:.24s}
-  .ad{font-weight:700;font-size:50px;letter-spacing:-2px}
-  .r{font-size:17px;font-weight:600;letter-spacing:-.2px}
-  .s{font-size:14px;opacity:.72}
-  .no{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;letter-spacing:1.2px;opacity:.6}
-  .chip{font-size:13px;font-weight:600}
-  .nab{animation:n 2.4s ease-in-out infinite}
-  @keyframes u{from{transform:translateY(34px);opacity:0}}
-  @keyframes n{50%{opacity:.35}}
-  @media (prefers-reduced-motion:reduce){.p,.nab{animation:none}}
+  text{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Inter","Segoe UI",Roboto,sans-serif}
+  .m{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+  .t{font-size:34px;font-weight:750;letter-spacing:-1.4px}
+  .r{font-size:14.5px;font-weight:600}
+  .s{font-size:12.5px;opacity:.72}
+  .p{animation:u .9s cubic-bezier(.22,1,.36,1) both}
+  .p2{animation-delay:.08s}.p3{animation-delay:.16s}.p4{animation-delay:.24s}
+  @keyframes u{from{opacity:0;transform:translateY(24px)}}
+  @media (prefers-reduced-motion:reduce){.p{animation:none}}
 </style>
+
+<!-- 01: Akts Studio UI (Liquid Glass) -->
 <g class="p">
-  <rect width="380" height="300" rx="24" fill="#ff5b4a"/>
-  <g fill="#0b0b0c">
-    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(11,11,12,.12)"/>
-    <circle class="nab" cx="40" cy="38" r="4" fill="#0b0b0c"/><text class="chip" x="51" y="43">Now</text>
-    <text class="no" x="356" y="43" text-anchor="end">01</text>
-    <text class="ad" x="24" y="204">PaketSoft</text>
-    <text class="r" x="26" y="236">Founder &amp; developer</text>
-    <text class="s" x="26" y="262">E-commerce platform · Next.js · PostgreSQL</text>
-  </g>
+  <rect width="282" height="310" rx="24" fill="url(#uiBg)" stroke="rgba(129,140,248,.32)"/>
+  <circle cx="230" cy="64" r="78" fill="#6366f1" fill-opacity=".16"/>
+  <rect x="20" y="20" width="96" height="26" rx="13" fill="rgba(255,255,255,.1)" stroke="rgba(255,255,255,.24)"/>
+  <text class="m" x="32" y="37" font-size="11" fill="#e0e7ff">UI SYSTEM</text>
+  <!-- Mini Liquid Glass preview pill -->
+  <rect x="20" y="76" width="242" height="62" rx="16" fill="rgba(255,255,255,.07)" stroke="rgba(255,255,255,.2)"/>
+  <circle cx="48" cy="107" r="14" fill="#818cf8" fill-opacity=".85"/>
+  <rect x="74" y="96" width="112" height="8" rx="4" fill="rgba(255,255,255,.7)"/>
+  <rect x="74" y="112" width="76" height="6" rx="3" fill="rgba(255,255,255,.28)"/>
+  <text class="t" x="20" y="218" fill="#f5f5f7">Akts UI</text>
+  <text class="r" x="20" y="248" fill="#c7d2fe">Liquid Glass · 120 fps</text>
+  <text class="s" x="20" y="274" fill="#f5f5f7">250+ components · ui.akts.tr</text>
 </g>
-<g class="p p2" transform="translate(410 0)">
-  <rect width="380" height="300" rx="24" fill="#141416"/>
-  <rect x=".5" y=".5" width="379" height="299" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
-  <g fill="#f5f5f7">
-    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.08)"/>
-    <circle class="nab" cx="40" cy="38" r="4" fill="#ff5b4a"/><text class="chip" x="51" y="43">Now</text>
-    <text class="no" x="356" y="43" text-anchor="end">02</text>
-    <text class="ad" x="24" y="204">BlankReel</text>
-    <text class="r" x="26" y="236">Developer</text>
-    <text class="s" x="26" y="262">Short-form video API · Remotion · Supabase</text>
-  </g>
+
+<!-- 02: PaketSoft (Bold Commerce Coral) -->
+<g class="p p2" transform="translate(306 0)">
+  <rect width="282" height="310" rx="24" fill="url(#psBg)"/>
+  <rect x="20" y="20" width="106" height="26" rx="13" fill="rgba(11,11,12,.14)"/>
+  <text class="m" x="32" y="37" font-size="11" fill="#0b0b0c">COMMERCE</text>
+  <!-- Mini storefront bars -->
+  <rect x="20" y="76" width="242" height="62" rx="16" fill="rgba(11,11,12,.12)"/>
+  <rect x="36" y="106" width="18" height="20" rx="5" fill="#0b0b0c" fill-opacity=".45"/>
+  <rect x="62" y="96" width="18" height="30" rx="5" fill="#0b0b0c" fill-opacity=".65"/>
+  <rect x="88" y="88" width="18" height="38" rx="5" fill="#0b0b0c" fill-opacity=".9"/>
+  <text class="m" x="124" y="114" font-size="14" font-weight="700" fill="#0b0b0c">0% KOMİSYON</text>
+  <text class="t" x="20" y="218" fill="#0b0b0c">PaketSoft</text>
+  <text class="r" x="20" y="248" fill="#0b0b0c">Founder &amp; Architect</text>
+  <text class="s" x="20" y="274" fill="#0b0b0c">30 themes · 66+ integrations</text>
 </g>
-<g class="p p3" transform="translate(820 0)">
-  <rect width="380" height="300" rx="24" fill="#141416"/>
-  <rect x=".5" y=".5" width="379" height="299" rx="23.5" fill="none" stroke="rgba(255,255,255,.09)"/>
-  <g fill="#f5f5f7">
-    <rect x="24" y="24" width="74" height="28" rx="14" fill="rgba(255,255,255,.08)"/>
-    <circle class="nab" cx="40" cy="38" r="4" fill="#ff5b4a"/><text class="chip" x="51" y="43">Now</text>
-    <text class="no" x="356" y="43" text-anchor="end">03</text>
-    <text class="ad" x="24" y="204">Akts Studio</text>
-    <text class="r" x="26" y="236">Founder</text>
-    <text class="s" x="26" y="262">Web, Android and ML · self-hosted</text>
+
+<!-- 03: Yörünge (WebXR Sky Islands & Orbit) -->
+<g class="p p3" transform="translate(612 0)">
+  <rect width="282" height="310" rx="24" fill="url(#yrBg)" stroke="rgba(56,189,248,.34)"/>
+  <circle cx="218" cy="94" r="64" fill="#38bdf8" fill-opacity=".14"/>
+  <rect x="20" y="20" width="104" height="26" rx="13" fill="rgba(56,189,248,.16)" stroke="rgba(125,211,252,.35)"/>
+  <text class="m" x="32" y="37" font-size="11" fill="#bae6fd">WEBXR CO-OP</text>
+  <!-- Orbital sky island emblem -->
+  <g transform="translate(141 108)">
+    <ellipse rx="68" ry="20" fill="none" stroke="rgba(125,211,252,.55)" stroke-width="1.4" transform="rotate(-14)"/>
+    <ellipse rx="46" ry="13" fill="none" stroke="rgba(251,191,36,.55)" stroke-width="1.2" transform="rotate(18)"/>
+    <circle r="11" fill="#38bdf8"/>
+    <circle cx="58" cy="-12" r="4" fill="#fbbf24"/>
+    <circle cx="-48" cy="14" r="3.5" fill="#f472b6"/>
   </g>
+  <text class="t" x="20" y="218" fill="#f5f5f7">Yörünge</text>
+  <text class="r" x="20" y="248" fill="#7dd3fc">Quest 3S · PC · Mobile</text>
+  <text class="s" x="20" y="274" fill="#f5f5f7">2–4p sky co-op · 36 islands</text>
+</g>
+
+<!-- 04: BlankReel (Monochrome Film / Video API) -->
+<g class="p p4" transform="translate(918 0)">
+  <rect width="282" height="310" rx="24" fill="url(#brBg)" stroke="rgba(255,255,255,.14)"/>
+  <rect x="20" y="20" width="98" height="26" rx="13" fill="rgba(255,255,255,.08)"/>
+  <text class="m" x="32" y="37" font-size="11" fill="#d4d4d8">VIDEO API</text>
+  <!-- Timeline frames -->
+  <rect x="20" y="76" width="242" height="62" rx="16" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.1)"/>
+  <rect x="34" y="92" width="44" height="30" rx="7" fill="rgba(255,255,255,.14)"/>
+  <rect x="86" y="92" width="72" height="30" rx="7" fill="rgba(255,255,255,.28)"/>
+  <rect x="166" y="92" width="82" height="30" rx="7" fill="rgba(255,255,255,.1)"/>
+  <text class="t" x="20" y="218" fill="#f5f5f7">BlankReel</text>
+  <text class="r" x="20" y="248" fill="#d4d4d8">Developer</text>
+  <text class="s" x="20" y="274" fill="#f5f5f7">Code → vertical video API</text>
 </g>
 </svg>
