@@ -1,0 +1,169 @@
+<svg width="840" height="260" viewBox="0 0 840 260"
+     xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="eymenaktas contribution activity, last 31 days, 1051 total">
+  <style>
+    .b { font: 600 16px 'Segoe UI', Ubuntu, sans-serif; fill: #ff5b4a }
+    .s { font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8e8e93 }
+    .k { font: 400 11px 'Segoe UI', Ubuntu, sans-serif; fill: #8e8e93 }
+    /* pathLength="1" sayesinde dasharray yolun gerçek uzunluğundan
+       bağımsız — sabit 4000 verilseydi kısa yolda çizim animasyonun
+       son saniyesinde bir anda oluyordu. */
+    .cizgi { stroke-dasharray: 1; stroke-dashoffset: 1; animation: ciz 1.6s ease forwards }
+    .alan  { opacity: 0; animation: ac .8s ease .6s forwards }
+    @keyframes ciz { to { stroke-dashoffset: 0 } }
+    @keyframes ac  { to { opacity: 1 } }
+    @media (prefers-reduced-motion: reduce) {
+      .cizgi { animation: none; stroke-dashoffset: 0 }
+      .alan  { animation: none; opacity: 1 }
+    }
+  </style>
+  <defs>
+    <linearGradient id="dolgu" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff5b4a" stop-opacity=".38" />
+      <stop offset="1" stop-color="#ff5b4a" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="838" height="258" rx="12" fill="#0b0b0c" stroke="#232326" />
+  <text x="24" y="34" class="b">Contribution activity</text>
+  <text x="816" y="34" class="s" text-anchor="end">last 31 days &#183; 1051 contributions</text>
+
+  <line x1="44" y1="214.0" x2="816" y2="214.0" stroke="#161618" />
+      <text x="34" y="218.0" class="k" text-anchor="end">0</text>
+  <line x1="44" y1="176.5" x2="816" y2="176.5" stroke="#161618" />
+      <text x="34" y="180.5" class="k" text-anchor="end">25</text>
+  <line x1="44" y1="139.0" x2="816" y2="139.0" stroke="#161618" />
+      <text x="34" y="143.0" class="k" text-anchor="end">50</text>
+  <line x1="44" y1="101.5" x2="816" y2="101.5" stroke="#161618" />
+      <text x="34" y="105.5" class="k" text-anchor="end">75</text>
+  <line x1="44" y1="64.0" x2="816" y2="64.0" stroke="#161618" />
+      <text x="34" y="68.0" class="k" text-anchor="end">100</text>
+
+  <path d="M44.0 214.0 L44.0 161.5 L69.7 178.0 L95.5 179.5 L121.2 166.0 L146.9 211.0 L172.7 214.0 L198.4 193.0 L224.1 191.5 L249.9 85.0 L275.6 167.5 L301.3 203.5 L327.1 191.5 L352.8 200.5 L378.5 176.5 L404.3 130.0 L430.0 166.0 L455.7 167.5 L481.5 203.5 L507.2 203.5 L532.9 166.0 L558.7 206.5 L584.4 142.0 L610.1 146.5 L635.9 88.0 L661.6 85.0 L687.3 139.0 L713.1 109.0 L738.8 131.5 L764.5 122.5 L790.3 172.0 L816.0 160.0 L816.0 214.0 Z" fill="url(#dolgu)" class="alan" />
+  <path d="M44.0 161.5 L69.7 178.0 L95.5 179.5 L121.2 166.0 L146.9 211.0 L172.7 214.0 L198.4 193.0 L224.1 191.5 L249.9 85.0 L275.6 167.5 L301.3 203.5 L327.1 191.5 L352.8 200.5 L378.5 176.5 L404.3 130.0 L430.0 166.0 L455.7 167.5 L481.5 203.5 L507.2 203.5 L532.9 166.0 L558.7 206.5 L584.4 142.0 L610.1 146.5 L635.9 88.0 L661.6 85.0 L687.3 139.0 L713.1 109.0 L738.8 131.5 L764.5 122.5 L790.3 172.0 L816.0 160.0" pathLength="1" fill="none" stroke="#ff5b4a" stroke-width="2.5"
+        stroke-linejoin="round" stroke-linecap="round" class="cizgi" />
+  <circle cx="44.0" cy="161.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 19: 35</title>
+    </circle>
+  <circle cx="69.7" cy="178.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 20: 24</title>
+    </circle>
+  <circle cx="95.5" cy="179.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 21: 23</title>
+    </circle>
+  <circle cx="121.2" cy="166.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 22: 32</title>
+    </circle>
+  <circle cx="146.9" cy="211.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 23: 2</title>
+    </circle>
+  <circle cx="198.4" cy="193.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 25: 14</title>
+    </circle>
+  <circle cx="224.1" cy="191.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 26: 15</title>
+    </circle>
+  <circle cx="249.9" cy="85.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 27: 86</title>
+    </circle>
+  <circle cx="275.6" cy="167.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 28: 31</title>
+    </circle>
+  <circle cx="301.3" cy="203.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 29: 7</title>
+    </circle>
+  <circle cx="327.1" cy="191.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Nov 30: 15</title>
+    </circle>
+  <circle cx="352.8" cy="200.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 1: 9</title>
+    </circle>
+  <circle cx="378.5" cy="176.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 2: 25</title>
+    </circle>
+  <circle cx="404.3" cy="130.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 3: 56</title>
+    </circle>
+  <circle cx="430.0" cy="166.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 4: 32</title>
+    </circle>
+  <circle cx="455.7" cy="167.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 5: 31</title>
+    </circle>
+  <circle cx="481.5" cy="203.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 6: 7</title>
+    </circle>
+  <circle cx="507.2" cy="203.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 7: 7</title>
+    </circle>
+  <circle cx="532.9" cy="166.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 8: 32</title>
+    </circle>
+  <circle cx="558.7" cy="206.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 9: 5</title>
+    </circle>
+  <circle cx="584.4" cy="142.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 10: 48</title>
+    </circle>
+  <circle cx="610.1" cy="146.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 11: 45</title>
+    </circle>
+  <circle cx="635.9" cy="88.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 12: 84</title>
+    </circle>
+  <circle cx="661.6" cy="85.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 13: 86</title>
+    </circle>
+  <circle cx="687.3" cy="139.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 14: 50</title>
+    </circle>
+  <circle cx="713.1" cy="109.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 15: 70</title>
+    </circle>
+  <circle cx="738.8" cy="131.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 16: 55</title>
+    </circle>
+  <circle cx="764.5" cy="122.5" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 17: 61</title>
+    </circle>
+  <circle cx="790.3" cy="172.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 18: 28</title>
+    </circle>
+  <circle cx="816.0" cy="160.0" r="4"
+      fill="#ff8a7a" stroke="#0b0b0c" stroke-width="2">
+      <title>Dec 19: 36</title>
+    </circle>
+
+  <text x="44.0" y="240" class="k" text-anchor="start">Nov 19</text>
+  <text x="352.8" y="240" class="k" text-anchor="middle">Dec 1</text>
+  <text x="816.0" y="240" class="k" text-anchor="end">Dec 19</text>
+</svg>
