@@ -44,10 +44,10 @@ for (const [tema, r] of Object.entries(TEMA)) {
     const w = Math.round(genislik("g5", metin, 17, -0.01) + 48);
     writeFileSync(`${C}/d-${ad}-${tema}.svg`, belge(w, 48, metin, `<rect x="1" y="2" width="${w - 2}" height="44" rx="12" fill="${dolu ? r.yazi : r.zemin}" stroke="${dolu ? r.yazi : r.cizgi}" stroke-width="1.5"/>${yaz("g5", metin, w / 2, 30, 17, dolu ? r.ters : r.yazi, { hiza: "orta", sik: -0.01 })}`));
   }
-  writeFileSync(`${C}/not-${tema}.svg`, belge(268, 48, "got an idea? write me here!", `<path d="M40 34C28 38 16 34 8 22M7 33 7 20 19 23" fill="none" stroke="${r.ad}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>${yaz("c6", "got an idea? write me here!", 48, 34, 24, r.ad)}`));
+  writeFileSync(`${C}/not-${tema}.svg`, belge(286, 48, "got an idea? write me here!", `<path d="M40 34C28 38 16 34 8 22M7 33 7 20 19 23" fill="none" stroke="${r.ad}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>${yaz("c6", "got an idea? write me here!", 48, 34, 24, r.ad)}`));
 
-  // Teknolojiler
-  {
+  // Teknolojiler (telefonda dar görünüm)
+  for (const [W, dar] of [[1200, ""], [560, "-dar"]]) {
     const T = [...readFileSync(`${PORT}/src/marka/teknolojiler.ts`, "utf8").matchAll(/"ad": "([^"]+)",\s*"renk": "([^"]+)",\s*"d": "([^"]+)"/g)];
     const orta = Math.ceil(T.length / 2), H = 148;
     const serit = (liste, y, yon) => {
@@ -57,12 +57,12 @@ for (const [tema, r] of Object.entries(TEMA)) {
         x += 44 + genislik("g5", ad, 27, -0.015) + 56;
       }
       x = Math.round(x);
-      const kopya = Math.ceil(1200 / x) + 1;
+      const kopya = Math.ceil(W / x) + 1;
       return { s: `<g class="${yon}">${Array.from({ length: kopya }, (_, i) => `<g transform="translate(${i * x})">${s}</g>`).join("")}</g>`, x };
     };
     const u = serit(T.slice(0, orta), 48, "u"), v = serit(T.slice(orta), 116, "v");
     const stil = `.u{animation:u ${Math.round(u.x / 34)}s linear infinite}.v{animation:v ${Math.round(v.x / 30)}s linear infinite}@keyframes u{to{transform:translateX(-${u.x}px)}}@keyframes v{from{transform:translateX(-${v.x}px)}to{transform:none}}@media(prefers-reduced-motion:reduce){.u,.v{animation:none}}`;
-    writeFileSync(`${C}/teknoloji-${tema}.svg`, belge(1200, H, `Technologies: ${T.map((t) => t[1]).join(", ")}`, `<linearGradient id="f"><stop offset="0" stop-color="#000"/><stop offset=".09" stop-color="#fff"/><stop offset=".91" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="m"><rect width="1200" height="${H}" fill="url(#f)"/></mask><g mask="url(#m)">${u.s}${v.s}</g>`, stil));
+    writeFileSync(`${C}/teknoloji${dar}-${tema}.svg`, belge(W, H, `Technologies: ${T.map((t) => t[1]).join(", ")}`, `<linearGradient id="f"><stop offset="0" stop-color="#000"/><stop offset=".09" stop-color="#fff"/><stop offset=".91" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="m"><rect width="${W}" height="${H}" fill="url(#f)"/></mask><g mask="url(#m)">${u.s}${v.s}</g>`, stil));
   }
 
   // Kapanış
@@ -75,6 +75,7 @@ for (const [tema, r] of Object.entries(TEMA)) {
 
 // İş kartları: gerçek ekranlar
 const KART = [
+  ["paketsoft-dar", "PaketSoft", "The e-commerce platform I founded", "logo/paketsoft.svg"],
   ["blankreel", "BlankReel", "Short vertical video from an API call", "logo/blankreel.svg"],
   ["ui", "Akts Studio UI", "453 components that move as one", "logo/akts.svg"],
   ["mehtapp", "MehtApp", "Prayer times, offline and ad-free", "logo/mehtapp.svg"],
@@ -87,7 +88,7 @@ const gecici = `${tmpdir()}/kart.png`;
 const s = await b.newPage({ viewport: { width: 418, height: 372 }, deviceScaleFactor: 2.5 });
 for (const [tema, r] of Object.entries(TEMA)) {
   for (const [id, ad, alt, lg] of KART) {
-    const ekran = id === "avantaj" ? `${VAR}/kayit/avantaj.webp` : `gorsel/ekran/${id}-${tema}.webp`;
+    const ekran = /avantaj|paketsoft/.test(id) ? `${VAR}/kayit/${id.replace("-dar", "")}.webp` : `gorsel/ekran/${id}-${tema}.webp`;
     await s.setContent(`<style>${font}*{box-sizing:border-box;margin:0}body{font:500 15px/1.35 G;background:transparent;letter-spacing:-.01em}
       .k{width:418px;height:372px;border-radius:18px;background:${r.yuzey};border:1px solid ${r.cizgi};overflow:hidden;position:relative}
       .u{display:flex;gap:12px;align-items:center;padding:18px 18px 0}.u img{width:42px;height:42px;border-radius:10px;object-fit:contain${id === "avantaj" ? ";background:#fff;padding:3px" : ""}}

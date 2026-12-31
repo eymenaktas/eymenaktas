@@ -9,7 +9,7 @@
   <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/not-dark.svg"><img src="gorsel/img/not-light.svg" height="44" alt="got an idea? write me here!"></picture>
 </p>
 
-<p align="center"><a href="https://paketsoft.com"><picture><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="gorsel/img/paketsoft-dark-sabit.webp"><source media="(prefers-reduced-motion: reduce)" srcset="gorsel/img/paketsoft-light-sabit.webp"><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/paketsoft-dark.webp"><img src="gorsel/img/paketsoft-light.webp" width="100%" alt="PaketSoft, the e-commerce platform I founded. Businesses open their own online store on it."></picture></a></p>
+<p align="center"><a href="https://paketsoft.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="gorsel/img/paketsoft-dar-dark.webp"><source media="(max-width: 600px)" srcset="gorsel/img/paketsoft-dar-light.webp"><source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="gorsel/img/paketsoft-dark-sabit.webp"><source media="(prefers-reduced-motion: reduce)" srcset="gorsel/img/paketsoft-light-sabit.webp"><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/paketsoft-dark.webp"><img src="gorsel/img/paketsoft-light.webp" width="100%" alt="PaketSoft, the e-commerce platform I founded. Businesses open their own online store on it."></picture></a></p>
 
 <p align="center">
   <a href="https://blankreel.com"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/blankreel-dark.webp"><img src="gorsel/img/blankreel-light.webp" width="418" alt="BlankReel. Short vertical video from an API call."></picture></a>
@@ -22,22 +22,22 @@
 
 ## Open source
 
-<img src="gorsel/logo/spam.svg" width="36" height="36" align="left" alt=""> **[Turkish Spam Model](https://github.com/Akts-Studio/turkce-spam-modeli)**<br>Spam classifier for Turkish email, 97.1% accurate, in production in Aktaş Mail.
+<img src="gorsel/logo/spam.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; **[Turkish Spam Model](https://github.com/Akts-Studio/turkce-spam-modeli)**<br>Spam classifier for Turkish email, 97.1% accurate, in production in Aktaş Mail.
 
-<img src="gorsel/logo/hlpulse.svg" width="36" height="36" align="left" alt=""> **[HL-PULSE](https://github.com/eymenaktas/TeknoAIHL-Pulse)**<br>Arrhythmia classification from 12-lead ECG that shows where the model looks. TEKNOFEST 2026.
+<img src="gorsel/logo/hlpulse.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; **[HL-PULSE](https://github.com/eymenaktas/TeknoAIHL-Pulse)**<br>Arrhythmia classification from 12-lead ECG that shows where the model looks. TEKNOFEST 2026.
 
-<img src="gorsel/logo/karekare.svg" width="36" height="36" align="left" alt=""> **[kare-kare](https://github.com/eymenaktas/karekare)**<br>Claude Code skill that turns HTML scenes into video, locked to the audio frame by frame.
+<img src="gorsel/logo/karekare.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; **[kare-kare](https://github.com/eymenaktas/karekare)**<br>Claude Code skill that turns HTML scenes into video, locked to the audio frame by frame.
 
-<img src="gorsel/logo/claudevr.svg" width="36" height="36" align="left" alt=""> **[Claude VR](https://github.com/eymenaktas/claude-vr)**<br>Voice Claude Code for Meta Quest. Unofficial.
+<img src="gorsel/logo/claudevr.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; **[Claude VR](https://github.com/eymenaktas/claude-vr)**<br>Voice Claude Code for Meta Quest. Unofficial.
 
-<img src="gorsel/logo/alev.svg" width="36" height="36" align="left" alt=""> **[Alev](https://github.com/eymenaktas/alev)**<br>Small coding models trained from scratch, with a command-line tool.
+<img src="gorsel/logo/alev.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; **[Alev](https://github.com/eymenaktas/alev)**<br>Small coding models trained from scratch, with a command-line tool.
 
-<img src="gorsel/logo/batarya.svg" width="36" height="36" align="left" alt=""> **[Battery cooling](https://github.com/eymenaktas/batarya-sogutma)**<br>Automatic pump cooling for an electric vehicle battery, on Arduino.
+<img src="gorsel/logo/batarya.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; **[Battery cooling](https://github.com/eymenaktas/batarya-sogutma)**<br>Automatic pump cooling for an electric vehicle battery, on Arduino.
 
 ## What I work with
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/teknoloji-dark.svg"><img src="gorsel/img/teknoloji-light.svg" width="100%" alt="TypeScript, React, Next.js, Tailwind CSS, three.js, Node.js, Python, PyTorch, ONNX, Kotlin and more"></picture>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="gorsel/img/teknoloji-dar-dark.svg"><source media="(max-width: 600px)" srcset="gorsel/img/teknoloji-dar-light.svg"><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/teknoloji-dark.svg"><img src="gorsel/img/teknoloji-light.svg" width="100%" alt="TypeScript, React, Next.js, Tailwind CSS, three.js, Node.js, Python, PyTorch, ONNX, Kotlin and more"></picture>
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eymenaktas/eymenaktas/output/etkinlik-dark.svg"><img src="https://raw.githubusercontent.com/eymenaktas/eymenaktas/output/etkinlik-light.svg" width="100%" alt="Contributions in the last 31 days"></picture></p>
+<p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eymenaktas/eymenaktas/output/etkinlik-dar-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/eymenaktas/eymenaktas/output/etkinlik-dar-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eymenaktas/eymenaktas/output/etkinlik-dark.svg"><img src="https://raw.githubusercontent.com/eymenaktas/eymenaktas/output/etkinlik-light.svg" width="100%" alt="Contributions in the last 31 days"></picture></p>
 
 <p align="center"><a href="mailto:eymen@akts.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/son-dark.svg"><img src="gorsel/img/son-light.svg" width="100%" alt="Tell me what you want to build. eymen@akts.tr"></picture></a></p>
