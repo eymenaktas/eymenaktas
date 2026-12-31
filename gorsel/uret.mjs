@@ -1,4 +1,4 @@
-// README.md, README.tr.md ve sabit görselleri (gorsel/img) üretir.
+// README.md (iki dil) ve sabit görselleri (gorsel/img) üretir.
 //   node gorsel/uret.mjs <portfolyo-deposu>
 import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { ACIK, DILLER, METIN, PAKETSOFT, PROJELER } from "./icerik.mjs";
@@ -40,9 +40,6 @@ for (const [tema, r] of Object.entries(TEMA)) {
     const w = Math.round(genislik("g5", metin, boy, -0.01) + boy * 2.8);
     yazdir(`${ad}-${tema}`, belge(w, h, metin, `<rect x="1" y="2" width="${w - 2}" height="${h - 4}" rx="12" fill="${dolu ? r.yazi : r.zemin}" stroke="${dolu ? r.yazi : r.cizgi}" stroke-width="1.5"/>${yaz("g5", metin, w / 2, h / 2 + boy * 0.35, boy, dolu ? r.ters : r.yazi, { hiza: "orta", sik: -0.01 })}`));
   };
-  // Dil seçimi: seçili olan dolu
-  for (const [i, ad] of ["English", "Türkçe"].entries()) for (const s of [0, 1]) dugme(`dil-${DILLER[i]}-${s ? "secili" : "diger"}`, ad, s, 15, 40);
-
   // Teknolojiler (telefonda dar görünüm); marka adları iki dilde aynı
   for (const [W, dar] of [[1200, ""], [560, "-dar"]]) {
     const orta = Math.ceil(T.length / 2), H = 148;
@@ -117,12 +114,9 @@ const resim = (ad, alt, olcu, { kok = `${C}/`, dar } = {}) => {
   return `<picture>${d}<source media="(prefers-color-scheme: dark)" srcset="${y(ad, "dark")}"><img src="${y(ad, "light")}" ${olcu} alt="${kacir(alt)}"></picture>`;
 };
 const orta = (...x) => `<p align="center">\n${x.map((s) => `  ${s}`).join("\n")}\n</p>`;
-DILLER.forEach((dil, i) => {
+const bolum = DILLER.map((dil, i) => {
   const M = (k) => METIN[k][i], TAM = 'width="100%"', DUG = 'height="44"', YARI = 'width="418"';
-  const adres = ["https://github.com/eymenaktas", "https://github.com/eymenaktas/eymenaktas/blob/main/README.tr.md"];
-  const README = [
-    "<!-- Bu dosya gorsel/uret.mjs ile üretilir; metinler gorsel/icerik.mjs içinde. -->",
-    `<p align="right">\n${DILLER.map((x, n) => `  ${bag(adres[n], resim(`dil-${x}-${n === i ? "secili" : "diger"}`, ["English", "Türkçe"][n], 'height="36"'))}`).join("\n")}\n</p>`,
+  return [
     orta(bag("https://eymen.akts.tr", resim(`giris-${dil}`, M("aciklama"), TAM))),
     orta(bag("https://eymen.akts.tr", resim(`d-portfolyo-${dil}`, M("portfolyo"), DUG)), bag("mailto:eymen@akts.tr", resim(`d-yaz-${dil}`, M("yaz"), DUG)), resim(`not-${dil}`, M("not"), DUG)),
     `## ${M("projeler")}`,
@@ -134,6 +128,8 @@ DILLER.forEach((dil, i) => {
     resim("teknoloji", T.map((t) => t[1]).join(", "), TAM, { dar: "teknoloji-dar" }),
     orta(resim(`etkinlik-${dil}`, M("etkinlik"), TAM, { kok: OUT, dar: `etkinlik-dar-${dil}` })),
     orta(bag("mailto:eymen@akts.tr", resim(`son-${dil}`, `${M("son").join(" ")} eymen@akts.tr`, TAM))),
-  ];
-  writeFileSync(i ? "README.tr.md" : "README.md", README.join("\n\n") + "\n");
+  ].join("\n\n");
 });
+// GitHub'da betik çalışmaz; dil aynı sayfada açılır bölümlerle seçilir. Türkçe üstte ve kapalı, İngilizce açık.
+const dilBolumu = (ad, acik, icerik) => `<details${acik ? " open" : ""} name="dil">\n<summary><b>${ad}</b></summary>\n<br>\n\n${icerik}\n\n</details>`;
+writeFileSync("README.md", `<!-- Bu dosya gorsel/uret.mjs ile üretilir; metinler gorsel/icerik.mjs içinde. -->\n\n${dilBolumu("Türkçe", 0, bolum[1])}\n\n${dilBolumu("English", 1, bolum[0])}\n`);
