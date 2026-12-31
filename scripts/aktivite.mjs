@@ -30,8 +30,17 @@ const gunler = sonuc.data.user.contributionsCollection.contributionCalendar.week
   .slice(-GUN);
 if (!gunler.length) throw new Error("Takvim boş döndü.");
 
-const AY = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-const tarih = (t) => `${AY[t.slice(5, 7) - 1]} ${Number(t.slice(8))}`;
+const DIL = {
+  en: {
+    ay: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    gun: (a, g) => `${a} ${g}`, sayi: "en-US", alt: (n) => `contributions in the last ${n} days`, tepe: (n, t) => `${n} on ${t}`,
+  },
+  tr: {
+    ay: ["Oca", "Şub", "Mar", "Nis", "May", "Haz", "Tem", "Ağu", "Eyl", "Eki", "Kas", "Ara"],
+    gun: (a, g) => `${g} ${a}`, sayi: "tr-TR", alt: (n) => `son ${n} gündeki katkı`, tepe: (n, t) => `${t}: ${n} katkı`,
+  },
+};
+const tarih = (d, t) => d.gun(d.ay[t.slice(5, 7) - 1], Number(t.slice(8)));
 const toplam = gunler.reduce((t, g) => t + g.contributionCount, 0);
 const tepe = gunler.reduce((a, g) => (g.contributionCount > a.contributionCount ? g : a));
 
@@ -57,15 +66,15 @@ for (const { dar, W, H, K, ADIM, KARE, TABAN, ...b } of OLCU) {
   // Tepe günün notu, sütunun boş kalan yanına yazılır.
   const ti = gunler.indexOf(tepe), sagda = ti > GUN / 2;
   const nx = sagda ? sutunX(ti) - 12 : sutunX(ti) + EN + 12, ny = TABAN - SIRA * ADIM + b.not * 1.5;
-  for (const [tema, r] of Object.entries(TEMA)) {
-    await writeFile(`${HEDEF}/etkinlik${dar}-${tema}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${kacir(`${toplam} contributions in the last ${gunler.length} days`)}">
+  for (const [dil, d] of Object.entries(DIL)) for (const [tema, r] of Object.entries(TEMA)) {
+    await writeFile(`${HEDEF}/etkinlik${dar}-${dil}-${tema}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${kacir(`${toplam} ${d.alt(gunler.length)}`)}">
 <style>.s{animation:s .5s cubic-bezier(.22,1,.36,1) backwards}@keyframes s{from{opacity:.35}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${dar ? 27 : 31}" fill="${r.yuzey}" stroke="${r.cizgi}" stroke-width="2"/>
 <path d="${zemin}" fill="${r.cizgi}"/><g fill="${r.nokta}">${sutun}</g>
-${yaz("g6", toplam.toLocaleString("en-US"), K, b.sy, b.sayi, r.yazi, { sik: -0.035 })}
-${yaz("g5", `contributions in the last ${gunler.length} days`, K, b.yy, b.yazi, r.soluk, { sik: -0.015 })}
-${yaz("c6", `${tepe.contributionCount} on ${tarih(tepe.date)}`, nx, +ny.toFixed(1), b.not, r.ad, { hiza: sagda ? "sag" : "sol" })}
-${yaz("g5", tarih(gunler[0].date), K, b.ay, b.alt, r.soluk)}${yaz("g5", tarih(gunler.at(-1).date), W - K, b.ay, b.alt, r.soluk, { hiza: "sag" })}
+${yaz("g6", toplam.toLocaleString(d.sayi), K, b.sy, b.sayi, r.yazi, { sik: -0.035 })}
+${yaz("g5", d.alt(gunler.length), K, b.yy, b.yazi, r.soluk, { sik: -0.015 })}
+${yaz("c6", d.tepe(tepe.contributionCount, tarih(d, tepe.date)), nx, +ny.toFixed(1), b.not, r.ad, { hiza: sagda ? "sag" : "sol" })}
+${yaz("g5", tarih(d, gunler[0].date), K, b.ay, b.alt, r.soluk)}${yaz("g5", tarih(d, gunler.at(-1).date), W - K, b.ay, b.alt, r.soluk, { hiza: "sag" })}
 </svg>`);
   }
 }

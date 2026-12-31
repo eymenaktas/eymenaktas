@@ -42,8 +42,7 @@ const bayer = (x, y) => {
 };
 
 /** Sıralı noktalama. Eşiğe yakın noktalar dalga gibi yanıp söner, ötekiler sabit durur. */
-export function noktalar(w, h, adim, alan, renk) {
-  const DALGA = 14;
+export function noktalar(w, h, adim, alan, renk, DALGA = 14) {
   const sabit = [], kume = Array.from({ length: DALGA }, () => []);
   const n = adim * 0.72;
   for (let j = 0; j * adim < h; j++)
@@ -59,4 +58,15 @@ export function noktalar(w, h, adim, alan, renk) {
     stil,
     svg: `<g fill="${renk}"><path d="${sabit.join("")}"/>${kume.map((k, i) => `<path class="n" style="animation-delay:-${((i / DALGA) * 7).toFixed(2)}s" d="${k.join("")}"/>`).join("")}</g>`,
   };
+}
+
+/** Yazıyı verilen genişliğe göre satırlara böler. */
+export function bol(font, metin, boy, en, sik = 0) {
+  const satir = [""];
+  for (const k of metin.split(" ")) {
+    const aday = satir.at(-1) ? `${satir.at(-1)} ${k}` : k;
+    if (genislik(font, aday, boy, sik) <= en) satir[satir.length - 1] = aday;
+    else satir.push(k);
+  }
+  return satir;
 }

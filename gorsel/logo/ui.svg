@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Akts Studio UI">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1c1c1f"/>
+      <stop offset="1" stop-color="#0a0a0a"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="hot" x1="34" y1="34" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#8a8a90"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#tile)"/>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>
+  <!-- square · rounded · circle · leaf: one mark per shape on the axis -->
+  <rect x="14" y="14" width="16" height="16" rx="2" fill="url(#ink)"/>
+  <rect x="34" y="14" width="16" height="16" rx="5.5" fill="url(#ink)" fill-opacity=".72"/>
+  <circle cx="22" cy="42" r="8" fill="url(#ink)" fill-opacity=".72"/>
+  <path d="M34 50V42a8 8 0 0 1 8-8h8v8a8 8 0 0 1-8 8z" fill="url(#hot)"/>
+</svg>

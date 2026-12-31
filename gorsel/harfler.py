@@ -6,7 +6,7 @@ from fontTools.ttLib import TTFont
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.pens.svgPathPen import SVGPathPen
 K = sys.argv[1]
-H = "".join(map(chr, range(32, 127))) + "ğĞıİöÖüÜçÇşŞ’·–→"
+H = "".join(map(chr, range(32, 127))) + "ğĞıİöÖüÜçÇşŞâÂîÎûÛ’·–→"
 def al(on, w):
     d = {}
     for ek in ("latin", "latin-ext"):
