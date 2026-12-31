@@ -1,0 +1,35 @@
+# Son 31 günün katkı grafiğini üretir. Çıktı `output` dalına yazılır, README oradan okur;
+# böylece main dalı her gece commit almaz.
+name: Profil görselleri
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # her gece 03:00 UTC
+  workflow_dispatch:       # elle de tetiklenebilsin
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Etkinlik grafiği
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+        run: node scripts/aktivite.mjs dist
+
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
