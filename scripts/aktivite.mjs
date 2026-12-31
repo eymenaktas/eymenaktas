@@ -59,7 +59,7 @@ for (const { dar, W, H, K, ADIM, KARE, TABAN, ...b } of OLCU) {
   const nx = sagda ? sutunX(ti) - 12 : sutunX(ti) + EN + 12, ny = TABAN - SIRA * ADIM + b.not * 1.5;
   for (const [tema, r] of Object.entries(TEMA)) {
     await writeFile(`${HEDEF}/etkinlik${dar}-${tema}.svg`, `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${kacir(`${toplam} contributions in the last ${gunler.length} days`)}">
-<style>.s{animation:s .5s cubic-bezier(.22,1,.36,1) backwards}@keyframes s{from{opacity:0;transform:translateY(14px)}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
+<style>.s{animation:s .5s cubic-bezier(.22,1,.36,1) backwards}@keyframes s{from{opacity:.35}}@media(prefers-reduced-motion:reduce){.s{animation:none}}</style>
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="${dar ? 27 : 31}" fill="${r.yuzey}" stroke="${r.cizgi}" stroke-width="2"/>
 <path d="${zemin}" fill="${r.cizgi}"/><g fill="${r.nokta}">${sutun}</g>
 ${yaz("g6", toplam.toLocaleString("en-US"), K, b.sy, b.sayi, r.yazi, { sik: -0.035 })}
