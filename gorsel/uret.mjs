@@ -81,6 +81,7 @@ for (const [tema, r] of Object.entries(TEMA)) {
     }
     dugme(`d-portfolyo-${dil}`, METIN.portfolyo[i], 1);
     dugme(`d-yaz-${dil}`, METIN.yaz[i], 0);
+    dugme(`d-discord-${dil}`, METIN.discord[i], 0);
     const nw = Math.ceil(genislik("c6", METIN.not[i], 24) + 58);
     yazdir(`not-${son}`, belge(nw, 48, METIN.not[i], `<path d="M40 34C28 38 16 34 8 22M7 33 7 20 19 23" fill="none" stroke="${r.ad}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>${yaz("c6", METIN.not[i], 48, 34, 24, r.ad)}`));
 
@@ -118,7 +119,7 @@ const bolum = DILLER.map((dil, i) => {
   const M = (k) => METIN[k][i], TAM = 'width="100%"', DUG = 'height="44"', YARI = 'width="418"';
   return [
     orta(bag("https://eymen.akts.tr", resim(`giris-${dil}`, M("aciklama"), TAM))),
-    orta(bag("https://eymen.akts.tr", resim(`d-portfolyo-${dil}`, M("portfolyo"), DUG)), bag("mailto:eymen@akts.tr", resim(`d-yaz-${dil}`, M("yaz"), DUG)), resim(`not-${dil}`, M("not"), DUG)),
+    orta(bag("https://eymen.akts.tr", resim(`d-portfolyo-${dil}`, M("portfolyo"), DUG)), bag("mailto:eymen@akts.tr", resim(`d-yaz-${dil}`, M("yaz"), DUG)), bag("https://akts.tr/discord", resim(`d-discord-${dil}`, M("discord"), DUG)), resim(`not-${dil}`, M("not"), DUG)),
     `## ${M("projeler")}`,
     orta(bag("https://paketsoft.com", resim(`paketsoft-${dil}`, `PaketSoft. ${PAKETSOFT.d[i]}`, TAM, { dar: `paketsoft-dar-${dil}` }))),
     orta(...PROJELER.map(([id, ad, url, , , d]) => bag(url, resim(`p-${id}-${dil}`, `${ad}. ${d[i]}`, YARI)))),

@@ -33,6 +33,7 @@ export const METIN = {
   aciklama: ["Eymen Aktaş. I build online stores, mobile apps and machine learning models. Founder of PaketSoft, developer at BlankReel.", "Eymen Aktaş. Online mağaza, mobil uygulama ve makine öğrenmesi modelleri geliştiriyorum. PaketSoft’un kurucusuyum, BlankReel’de developer’ım."],
   portfolyo: ["Portfolio", "Portfolyo"],
   yaz: ["Work with me", "Birlikte çalışalım"],
+  discord: ["Join the Discord", "Discord’a katıl"],
   not: ["got an idea? write me here!", "bir fikrin varsa buradan yaz!"],
   projeler: ["Projects", "Projeler"],
   acik: ["Open source", "Açık kaynak"],

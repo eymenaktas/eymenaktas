@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://eymen.akts.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/d-portfolyo-tr-dark.svg"><img src="gorsel/img/d-portfolyo-tr-light.svg" height="44" alt="Portfolyo"></picture></a>
   <a href="mailto:eymen@akts.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/d-yaz-tr-dark.svg"><img src="gorsel/img/d-yaz-tr-light.svg" height="44" alt="Birlikte çalışalım"></picture></a>
+  <a href="https://akts.tr/discord"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/d-discord-tr-dark.svg"><img src="gorsel/img/d-discord-tr-light.svg" height="44" alt="Discord’a katıl"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/not-tr-dark.svg"><img src="gorsel/img/not-tr-light.svg" height="44" alt="bir fikrin varsa buradan yaz!"></picture>
 </p>
 
@@ -67,6 +68,7 @@
 <p align="center">
   <a href="https://eymen.akts.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/d-portfolyo-en-dark.svg"><img src="gorsel/img/d-portfolyo-en-light.svg" height="44" alt="Portfolio"></picture></a>
   <a href="mailto:eymen@akts.tr"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/d-yaz-en-dark.svg"><img src="gorsel/img/d-yaz-en-light.svg" height="44" alt="Work with me"></picture></a>
+  <a href="https://akts.tr/discord"><picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/d-discord-en-dark.svg"><img src="gorsel/img/d-discord-en-light.svg" height="44" alt="Join the Discord"></picture></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="gorsel/img/not-en-dark.svg"><img src="gorsel/img/not-en-light.svg" height="44" alt="got an idea? write me here!"></picture>
 </p>
 
